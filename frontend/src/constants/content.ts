@@ -309,13 +309,13 @@ export const CONTENT = {
       handle: "@ibistek.uty",
       logo: "/images/logos/brand-raw.webp",
       stats: {
-        posts: 163,
-        followers: "1.3k",
+        posts: 174,
+        followers: "1.4k",
       },
       feedImages: [
-        "/images/assets/feed-1.webp",
-        "/images/assets/feed-2.webp",
-        "/images/assets/feed-3.webp",
+        "/images/assets/new-feed-1.webp",
+        "/images/assets/new-feed-2.webp",
+        "/images/assets/new-feed-3.webp",
         "/images/assets/feed-4.webp",
       ],
       socialLinks: [
